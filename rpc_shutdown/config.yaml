@@ -28,3 +28,4 @@ schema:
 startup: services
 stdin: true
 init: false
+supervisor_api_tcp: false
